@@ -1,0 +1,20 @@
+{
+  "vehicle_name": "Genesis GMR-001 (public-spec-inspired model)",
+  "engine_displacement_l": 3.2,
+  "engine_power_hp_public": 680,
+  "engine_torque_nm_public": 637,
+  "mgu_max_power_kw": 50.0,
+  "minimum_mass_kg_public": 1030,
+  "max_speed_kmh_public": 345,
+  "fuel_tank_l_public": 110,
+  "gearbox": "Xtrac 7-speed sequential",
+  "drivetrain": "Rear-wheel drive",
+  "system_power_limit_kw_model": 500.0,
+  "battery_capacity_kwh_assumption": 1.5,
+  "drag_coefficient_assumption": 0.9,
+  "frontal_area_m2_assumption": 1.8,
+  "rolling_resistance_assumption": 0.015,
+  "drivetrain_efficiency_assumption": 0.94,
+  "engine_efficiency_assumption": 0.34,
+  "regen_efficiency_assumption": 0.7
+}
