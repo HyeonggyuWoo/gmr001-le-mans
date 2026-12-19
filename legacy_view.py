@@ -93,7 +93,7 @@ def render_legacy():
         c1.metric("최고 속도", f"{df.speed_kmh.max():.1f} km/h")
         c2.metric("누적 연료 소비량", f"{df.fuel_used_l.iloc[-1]:.3f} L")
         c3.metric("최종 배터리 SOC", f"{df.battery_soc_pct.iloc[-1]:.1f}%")
-        recovered_kwh = np.trapz(df.regen_power_kw, df.time_s) / 3600
+        recovered_kwh = np.trapezoid(df.regen_power_kw, df.time_s) / 3600
         c4.metric("회생 에너지", f"{recovered_kwh:.3f} kWh")
 
         fig_speed = go.Figure()
