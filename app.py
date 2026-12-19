@@ -37,8 +37,10 @@ slow = df.loc[df.slow_score.idxmax()]
 
 photo, info = st.columns([1.65, 1])
 with photo:
-    st.image(str(ROOT / "assets" / "gmr19_illustration.png"), use_container_width=True)
-    st.caption("교육용 차량 도식 · 실제 차량 사진은 공식 미디어룸에서 확인하세요.")
+    st.image(str(ROOT / "assets" / "gmr19_lemans_cc_by_sa.jpg"), use_container_width=True)
+    st.caption("2026 르망 테스트 데이 #19 · 사진 T GOUREAU / "
+               "[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:24_Heures_du_Mans_2026_Hypercar_No._19_Genesis_GMR-001-Hypercar.jpg) · "
+               "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 원본 사진")
     st.link_button("Genesis 공식 #19 사진 보기", "https://newsroom.genesis.com/surviving-le-mans-genesis-magma-racings-historic-24-hour-debut/")
 with info:
     st.markdown("### Race overview")

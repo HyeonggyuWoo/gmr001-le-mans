@@ -1,6 +1,6 @@
 # GMR-001 #19 르망 데이터 분석실
 
-공유용 버전입니다. 차량은 교육용 도식으로 표시하며 실제 사진은 Genesis 공식 링크에서 볼 수 있습니다. 배포 방법은 [DEPLOY_KO.md](DEPLOY_KO.md)를 참고하세요.
+2026 르망 테스트 데이 #19 실제 사진을 사용합니다. 사진은 T GOUREAU의 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 저작물입니다. 자세한 출처는 [사진 크레딧](assets/PHOTO_CREDIT.md)을 참고하세요. 배포 방법은 [DEPLOY_KO.md](DEPLOY_KO.md)를 참고하세요.
 
 2026 르망 24시간 레이스의 Genesis Magma Racing #19 공식 타이밍 기록을 활용한 비공식 교육용 Streamlit 대시보드입니다.
 
